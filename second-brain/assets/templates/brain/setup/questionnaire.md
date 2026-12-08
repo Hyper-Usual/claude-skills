@@ -2,6 +2,14 @@
 
 Asked once, before 01_crawl. Each answer is written where the brain reads it, so no later step asks again.
 
+Ask with the question tool (in Claude: `AskUserQuestion`), never as text: questions 1 to 4 in one call, then 5 to 7 in a second. Give choices where the answer is one of a few:
+- question 2: the person you are talking to, as the first choice
+- question 3: "I'll add files now", "None yet"
+- question 4: the formats, several allowed
+- question 7: "Add links now", "Later"
+
+Use a text box for the website, folder paths and the keep-out list. Questions already answered at install (name, website) are skipped.
+
 1. **What is the brand called, and what is its website?**
    - The name replaces `{Brand}` in `AGENTS.md` and `CONTEXT.md`.
    - The website goes into the `website:` line of `brand/company.md` and into `_meta/settings.json`.

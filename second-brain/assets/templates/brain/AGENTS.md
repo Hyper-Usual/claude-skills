@@ -31,6 +31,7 @@ What {Brand} is, how it positions itself, how it looks, how its videos are cut, 
 | first setup | `setup/questionnaire.md`, then `setup/CONTEXT.md` | the next stage whose check has not passed |
 | the owner approves a stage's drafts | `brand/CONTEXT.md` | run `python3 -I _tools/approve.py <stage>` |
 | the site changed, check the site for errors | `setup/CONTEXT.md`, "Update from the website" | `sources/site/`, the claims, the findings; `brand/` once approved |
+| check for updates to the skill | run `python3 -I _tools/update.py` (add `--apply` to update the scripts) | `_tools/`, a log line |
 | the findings report | run `python3 -I _tools/report.py`, then share `report/findings-<date>.pdf` | `report/` |
 
 ## Rules

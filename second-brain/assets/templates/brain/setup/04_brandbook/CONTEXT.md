@@ -31,4 +31,4 @@ Do NOT load: `sources/site/pages/`, the claim batches.
 - `output/brandbook.md`, `output/brand.json` (drafts), `output/assets/`
 
 ## Check
-The owner approves or edits the brandbook and settles the visual items, which go into `brand/decisions.md`. Then run `python3 -I _tools/approve.py 04_brandbook`. It moves the brandbook, `brand.json` and the assets into `brand/` as approved and writes `check.md`.
+The owner approves or edits the brandbook (ask with the question tool: "Approve (Recommended)", "I want changes") and settles the visual items, one question each, which go into `brand/decisions.md`. Then run `python3 -I _tools/approve.py 04_brandbook`. It moves the brandbook, `brand.json` and the assets into `brand/` as approved and writes `check.md`.

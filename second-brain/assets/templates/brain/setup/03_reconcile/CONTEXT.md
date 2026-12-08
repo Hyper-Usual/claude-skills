@@ -25,6 +25,10 @@ Do NOT load: the batch files, several topic files at once, or `sources/site/page
 
 ## Check
 The owner goes through `inconsistencies.md` item by item and picks a version or states the truth.
+- Ask with the question tool, high severity first, up to 4 items per call.
+- Each item is one question: its title, with every version as a choice and the proposal first, marked "(Recommended)". The owner can type their own truth.
+- Errors on the site ask "Fix (Recommended)", "Leave it".
+- Approving the drafts is one more question: "Approve (Recommended)", "I want changes".
 - Each answer goes into `brand/decisions.md`, and the drafts in `output/` are updated to match.
 - Every error the owner says to `fix` becomes a line in `work/yyyy-mm-website-fixes/CONTEXT.md`. Copy `_templates/project.md` there the first time, with status `planned`, and list each fix under Next as `- [ ] page: what to change`. Then regenerate the board.
 - When the owner approves the drafts, run `python3 -I _tools/approve.py 03_reconcile`. It fails while any item has no answer in `decisions.md` or `claims.py check` fails. Otherwise it moves the three drafts into `brand/` as approved and writes `check.md` here: `pass`, the date, and the number of items settled.

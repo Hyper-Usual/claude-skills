@@ -49,6 +49,7 @@ Then ask your agent to "set up a second brain for <website>".
 
 ## What's inside
 
+- `VERSION`: this copy's version.
 - `SKILL.md`: the method and the modes. Load it first; it routes to the rest.
 - `references/`: `core.md` (icm-architect's detail, unchanged), `brain.md` (the form, bringing in what exists, failure modes), `video-desk.md` (the contract with a video desk).
 - `assets/templates/`: `brain/`, the blank brain (a new brain is a copy), and `umbrella/`, the top folder for several brands with the shared taste book.
@@ -60,6 +61,7 @@ Then ask your agent to "set up a second brain for <website>".
   - `todo.py`
   - `report.py`
   - `index.py` (with `--board` and `--brands`)
+  - `update.py`: compares the skill, or a brain's scripts, with the latest copy in the repo
   - `links.py`, `viz.py`
 
 MIT licensed.

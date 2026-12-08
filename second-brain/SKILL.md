@@ -68,8 +68,15 @@ Where a brain breaks an icm-architect convention on purpose (its folder names), 
 ## Modes
 
 **Set up.** Use it the first time. Ask before installing anything.
-1. Ask whether there is one brand or several. Get each brand's name and website.
-2. Ask where to keep it, and use exactly the folder the owner picks. Nothing goes anywhere else.
+
+**How to ask.** Every question in setup goes to the owner through the agent's question tool (in Claude: `AskUserQuestion`), never as a list of questions in a message.
+- Up to 4 questions per call, each with 2 to 4 choices, the recommended one first and marked "(Recommended)".
+- The owner can always type their own answer, so add no "Other" option.
+- Use a text box for open answers (a name, a website, a folder path), and allow several choices where several can be true (formats, likes).
+- Say in a single sentence what you are about to ask, then call the tool. After the answers come back, write each one where it belongs before asking the next set.
+- Only when the agent has no question tool: ask in plain text, one question at a time, and wait.
+1. Ask, in one call: one brand or several (choices), each brand's name and website (text), and where to keep it (text, with the current folder offered as a choice).
+2. Use exactly the folder the owner picks. Nothing goes anywhere else.
 3. Install by copying. Never overwrite anything already in the folder; if a brand's folder already exists, stop and ask.
    - **One brand:** copy [assets/templates/brain/](assets/templates/brain/) into the chosen folder as `<Brand> Brain/`, and every file in [scripts/](scripts/) into its `_tools/`.
    - **Several brands:**
@@ -78,13 +85,13 @@ Where a brain breaks an icm-architect convention on purpose (its folder names), 
    - Replace `{Brand}` (and `{Owner}` in an umbrella) in `AGENTS.md` and `CONTEXT.md`.
    - If the empty working folders (`setup/*/output/`, `sources/site/pages/`) did not come across, create them.
    - Run `python3 -I _tools/taste.py index`, then `python3 -I _tools/links.py`, which must pass. In an umbrella, also run `python3 -I _tools/index.py . --brands`.
-4. Check the tools the scripts use: `curl`, `python3`, `ffmpeg` and `yt-dlp` (for links). Offer to install whatever is missing (`brew install ffmpeg yt-dlp` on a Mac), and wait for a yes.
+4. Check the tools the scripts use: `curl`, `python3`, `ffmpeg` and `yt-dlp` (for links). If any are missing, ask with the question tool whether to install them (`brew install ffmpeg yt-dlp` on a Mac): "Install now (Recommended)" or "Not now". Wait for the answer.
 5. For each brand, run [setup/questionnaire.md](assets/templates/brain/setup/questionnaire.md), then [setup/](assets/templates/brain/setup/CONTEXT.md), stage by stage, from that brand's folder. The contracts are already written. Stop at each check.
 6. **Material that already exists** (a brand book, approved colours and rules, videos the owner already collected) comes in through the same doors. [references/brain.md](references/brain.md), "Bringing in what exists", says how.
 
 **Add a brand later.**
 - **Several brands already:** copy the brain template into the umbrella as `<Brand>/`, without `taste/`. Run its questionnaire and setup, then regenerate the umbrella's `_index.md`.
-- **One brand so far:** ask whether to turn the folder into an umbrella. If yes:
+- **One brand so far:** ask with the question tool whether to turn the folder into an umbrella. If yes:
   1. Make a new umbrella folder beside the brain.
   2. Move the brain into it unchanged, after the owner says yes.
   3. Move the brain's `taste/` up to the umbrella, and re-run `taste.py index` there.
@@ -100,6 +107,12 @@ Where a brain breaks an icm-architect convention on purpose (its folder names), 
 - **Projects:** starting, moving or closing one is in `work/CONTEXT.md`.
 - **Memory:** the log, the focus and rules learned from feedback are in `memory/CONTEXT.md`.
 - **The taste book:** adding something the owner likes is in the taste book's `CONTEXT.md`.
+
+**Update.** At the start of a set up, and whenever the owner asks whether things are up to date, run `python3 -I scripts/update.py` from the skill, or `python3 -I _tools/update.py` from a brain.
+- It compares each file with the latest copy in the skill's GitHub repo, and says what is new or changed.
+- Ask with the question tool before running `--apply`. That updates only a brain's scripts and keeps the old ones in `_tools/_previous/`.
+- A changed contract or template is listed for the owner to decide, never copied over: a brain is restructured only on their word.
+- The skill itself is updated where it was installed.
 
 **Refresh.** Use it when the site has changed: `setup/CONTEXT.md`, "Update from the website". Nothing in `brand/` changes until the owner approves.
 

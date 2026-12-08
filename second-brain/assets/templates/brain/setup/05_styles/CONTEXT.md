@@ -11,7 +11,7 @@ Do NOT load: `brand/company.md`, `brand/positioning.md`, the claim batches, the 
 
 ## Process
 1. Copy `../../brand/formats.md` to `output/formats.md` and fill it: each format the brand makes, its shape, and its style file.
-2. For each format, the owner picks 1 to 5 taste items tagged for this brand or for any brand.
+2. For each format, the owner picks 1 to 5 taste items tagged for this brand or for any brand. Ask with the question tool, several choices allowed: each item's title and what the owner likes about it. Ask about approving each style the same way.
    - If there are none yet, they add some: `python3 -I _tools/taste.py add <link or file> --format <format> --brand <brand> --likes <what> --note "<why>"`, or from a video desk.
    - Links that want a login take `--cookies chrome` (or `safari`, `firefox`).
    - If a link still fails, ask the owner for the file.
