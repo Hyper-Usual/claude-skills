@@ -1,0 +1,18 @@
+{
+  "name": "video-desk",
+  "version": "0.1.0",
+  "description": "Claude as a video editor on your Mac: drop footage in To Edit/<Company>/Reels, Podcasts or Long Form and get finished, on-brand reels, podcast episodes and clips, and 16:9 long form, with one board (the Video Desk) for the calls that need taste. Includes setup, the editing engine and the editing skills.",
+  "author": {
+    "name": "Hyper Usual"
+  },
+  "keywords": [
+    "video",
+    "reels",
+    "podcast",
+    "editing",
+    "captions",
+    "motion graphics"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/Hyper-Usual/claude-skills"
+}

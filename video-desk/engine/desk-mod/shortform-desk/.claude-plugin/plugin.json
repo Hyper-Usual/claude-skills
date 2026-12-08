@@ -1,0 +1,14 @@
+{
+  "name": "shortform-desk",
+  "version": "1.5.0",
+  "description": "The Video Desk as a pane, Studio's whole job inside Claude: watch (versions, hooks, shots, chapters, the episode transcript, titles), pick clips, check the cut, pick a look, check graphics, the clip editor, notes with Claude's replies, the brand book and Inspiration. Video plays in the pane; in a terminal as real pixels.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Video Desk"
+  },
+  "network": {
+    "hosts": [
+      "127.0.0.1:8765"
+    ]
+  }
+}

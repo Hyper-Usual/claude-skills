@@ -5,6 +5,7 @@ Agent skills from Hyper Usual. Each folder here is one skill: a `SKILL.md` with 
 | Skill | What it does |
 |---|---|
 | [second-brain](second-brain/) | Builds and runs a brand's second brain as one folder. It reads the brand's website and guideline files, finds every inconsistency, and keeps the brandbook, a taste book of videos you like, editing styles, projects and memory for a video desk to work from. |
+| [video-desk](video-desk/) | A Claude plugin that turns Claude into a video editor on your Mac: drop footage in To Edit/<Company>/Reels, Podcasts or Long Form and get finished on-brand reels, podcast episodes and clips, and 16:9 long form. Setup explains it, checks for second-brain and links the brand book, asks what you make and creates the folders. Install the whole folder as a plugin, not one skill at a time. |
 
 ## Install a skill
 
