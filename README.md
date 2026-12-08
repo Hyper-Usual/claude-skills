@@ -26,6 +26,15 @@ git clone https://github.com/Hyper-Usual/claude-skills.git
 cp -R claude-skills/second-brain ~/.claude/skills/
 ```
 
+## Check for updates
+
+Each package can check itself against this repo:
+- second-brain: `python3 -I second-brain/scripts/update.py`, or `python3 -I _tools/update.py` inside a brain
+  (`--apply` updates a brain's scripts)
+- video-desk: `python3 -I video-desk/skills/video-desk-setup/scripts/update.py` (also checks the installed engine)
+
+Or ask Claude to "check for updates". A private repo needs `gh auth login`.
+
 ## Rules for this repo
 
 - One skill per folder, at the top level, named like the skill (lowercase, hyphens).
